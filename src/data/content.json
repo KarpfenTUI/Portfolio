@@ -1,0 +1,86 @@
+{
+  "personal": {
+    "name": "Oliver Beyer",
+    "title": "Full-Stack Developer & UI/UX Enthusiast",
+    "tagline": "Building digital experiences that blend form and function.",
+    "email": "oliver.bey05@gmail.com",
+    "socials": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com"
+    }
+  },
+  "about": {
+    "image": "/images/profile.png",
+    "bio": "I am a passionate developer with a knack for creating elegant solutions to complex problems. With a background in both design and engineering, I bridge the gap between aesthetics and functionality. I love exploring new technologies and pushing the boundaries of web development."
+  },
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Building fast, responsive, and scalable web applications using modern technologies.",
+      "icon": "FaCode"
+    },
+    {
+      "title": "UI/UX Design",
+      "description": "Designing intuitive and visually appealing user interfaces that delight users.",
+      "icon": "FaPaintBrush"
+    },
+    {
+      "title": "Mobile App Dev",
+      "description": "Creating cross-platform mobile experiences that work seamlessly on iOS and Android.",
+      "icon": "FaMobileAlt"
+    },
+    {
+      "title": "Consulting",
+      "description": "Providing technical guidance and architectural advice for your next big project.",
+      "icon": "FaLightbulb"
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "E-Commerce Platform",
+      "description": "A full-featured online store with cart, checkout, and admin dashboard.",
+      "image": "/images/ecommerce.png",
+      "tags": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "links": {
+        "demo": "#",
+        "github": "#"
+      }
+    },
+    {
+      "title": "Task Management App",
+      "description": "A productivity tool for teams to track projects and collaborate in real-time.",
+      "image": "/images/task-app.png",
+      "tags": [
+        "Vue.js",
+        "Firebase",
+        "Tailwind"
+      ],
+      "links": {
+        "demo": "#",
+        "github": "#"
+      }
+    },
+    {
+      "title": "Portfolio Website",
+      "description": "A modern portfolio site showcasing creative work and professional skills.",
+      "image": "/images/portfolio.png",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Framer Motion"
+      ],
+      "links": {
+        "demo": "#",
+        "github": "#"
+      }
+    }
+  ],
+  "contact": {
+    "message": "Interested in working together? Let's connect!"
+  }
+}
