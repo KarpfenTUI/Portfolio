@@ -9,9 +9,9 @@ import Footer from './components/Footer';
 
 const App: React.FC = () => {
   return (
-    <div className="bg-primary min-h-screen text-text overflow-x-hidden">
+    <div className="bg-primary min-h-screen text-text overflow-x-hidden relative">
       <Navbar />
-      <main>
+      <main className="relative z-10">
         <Hero />
         <About />
         <Services />
