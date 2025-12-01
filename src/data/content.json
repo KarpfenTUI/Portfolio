@@ -11,7 +11,7 @@
     }
   },
   "about": {
-    "image": "/images/profile1.jpg",
+    "image": "/images/profile.jpg",
     "bio": "I am a passionate developer with a knack for creating elegant solutions to complex problems. With a background in both design and engineering, I bridge the gap between aesthetics and functionality. I love exploring new technologies and pushing the boundaries of web development."
   },
   "services": [
